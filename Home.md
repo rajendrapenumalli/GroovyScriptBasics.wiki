@@ -11,6 +11,7 @@
   * Creating Random Strings
   * Creating Date String
   * Creating Date In Specified Time Zone
+* Regex Pattrens
 * Groovy Quotes
   * Single Quote
   * Double Quote
