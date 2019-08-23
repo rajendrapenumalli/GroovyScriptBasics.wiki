@@ -4,6 +4,7 @@
 * Groovy Truth
 * File Operations and Short Hand Operators
 * Groovy Assertion
+* Groovy Class
 * Groovy Strings and String Interpolation
 * Groovy Quotes
   * Single Quote
