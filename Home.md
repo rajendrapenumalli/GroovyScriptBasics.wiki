@@ -5,7 +5,9 @@
 * File Operations and Short Hand Operators
 * Groovy Assertion
 * Groovy Class
-* Groovy Strings and String Interpolation
+* Groovy Strings
+  * String Interpolation
+  * Slashy Strings
 * Groovy Quotes
   * Single Quote
   * Double Quote
