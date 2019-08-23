@@ -8,6 +8,8 @@
 * Type Coercion
 * Groovy Truth
 * File Operations and Short Hand Operators
+  * Reading txt /flat file
+  * Reading csv file
 * Groovy Assertion and Boolean expressions
 * Groovy Class
 * Groovy Strings
