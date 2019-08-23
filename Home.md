@@ -2,7 +2,6 @@
 * Groovy data types
 * Type Coercion
 * Groovy Truth
-* For-each and Iterator
 * File Operations and Short Hand Operators
 * Groovy Assertion
 * Groovy Strings and String Interpolation
@@ -15,3 +14,4 @@
   * List
   * Set
   * Map
+* For-each and Iterator
