@@ -5,6 +5,7 @@
 * For-each and Iterator
 * File Operations and Short Hand Operators
 * Groovy Assertion
+* Groovy Strings and String Interpolation
 * Groovy Quotes
   * Single Quote
   * Double Quote
