@@ -1,4 +1,9 @@
 * Groovy Optionals
+  1. Optional parentheses
+  2. Optional semicolons
+  3. Optional return keyword
+  4. Optional public keyword
+  4. Optional typing
 * Groovy data types
 * Type Coercion
 * Groovy Truth
