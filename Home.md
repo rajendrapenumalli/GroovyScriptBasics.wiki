@@ -8,6 +8,9 @@
 * Groovy Strings
   * String Interpolation
   * Slashy Strings
+  * Creating Random Strings
+  * Creating Date String
+  * Creating Date In Specified Time Zone
 * Groovy Quotes
   * Single Quote
   * Double Quote
