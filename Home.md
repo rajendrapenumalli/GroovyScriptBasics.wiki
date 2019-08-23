@@ -12,3 +12,6 @@
   * Trippe Quote 
 * Groovy Comments
 * Groovy Collections
+  * List
+  * Set
+  * Map
